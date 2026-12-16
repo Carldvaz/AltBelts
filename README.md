@@ -77,8 +77,10 @@ AltBelts only adds its own files: `plugins\AltBelts.dlp`, `plugins\AltBelts.txt`
 
 - The alt belt has to be installed in the game.
 - Menus still show the main belt.
-- When the game gets updated, AltBelts stops working until a new version comes out.
-  The app tells you when your game version isn't supported yet.
+- When the game gets updated, AltBelts looks for what it needs on its own. If it can't
+  find something, it turns off just that part (or all of AltBelts, if it can't work
+  without it) until a new version comes out. The app tells you what happened after you
+  start the game once.
 - Trios titles and Mixed Tag title matches work in Exhibition and Universe. The
   Contenders screen in Universe still shows two champions.
 - AltBelts doesn't change a single byte of the game's code: it redirects a few of the
